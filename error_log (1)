@@ -1,0 +1,28 @@
+[02-Nov-2026 18:03:27 Asia/Kolkata] PHP Fatal error:  Uncaught Error: Call to undefined function ensure_v2_tables() in /home/dainikt1/public_html/admin/index.php:242
+Stack trace:
+#0 {main}
+  thrown in /home/dainikt1/public_html/admin/index.php on line 242
+[02-Nov-2026 18:03:30 Asia/Kolkata] PHP Fatal error:  Uncaught Error: Call to undefined function ensure_v2_tables() in /home/dainikt1/public_html/admin/index.php:242
+Stack trace:
+#0 {main}
+  thrown in /home/dainikt1/public_html/admin/index.php on line 242
+[02-Nov-2026 18:03:31 Asia/Kolkata] PHP Fatal error:  Uncaught Error: Call to undefined function ensure_v2_tables() in /home/dainikt1/public_html/admin/index.php:242
+Stack trace:
+#0 {main}
+  thrown in /home/dainikt1/public_html/admin/index.php on line 242
+[02-Nov-2026 18:03:39 Asia/Kolkata] PHP Fatal error:  Uncaught Error: Call to undefined function ensure_v2_tables() in /home/dainikt1/public_html/admin/index.php:242
+Stack trace:
+#0 {main}
+  thrown in /home/dainikt1/public_html/admin/index.php on line 242
+[02-Nov-2026 18:03:44 Asia/Kolkata] PHP Fatal error:  Uncaught Error: Call to undefined function ensure_v2_tables() in /home/dainikt1/public_html/admin/index.php:242
+Stack trace:
+#0 {main}
+  thrown in /home/dainikt1/public_html/admin/index.php on line 242
+[02-Nov-2026 18:03:49 Asia/Kolkata] PHP Fatal error:  Uncaught Error: Call to undefined function ensure_v2_tables() in /home/dainikt1/public_html/admin/index.php:242
+Stack trace:
+#0 {main}
+  thrown in /home/dainikt1/public_html/admin/index.php on line 242
+[02-Nov-2026 18:04:10 Asia/Kolkata] PHP Fatal error:  Uncaught Error: Call to undefined function ensure_v2_tables() in /home/dainikt1/public_html/admin/index.php:242
+Stack trace:
+#0 {main}
+  thrown in /home/dainikt1/public_html/admin/index.php on line 242
